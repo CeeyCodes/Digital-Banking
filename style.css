@@ -1,0 +1,229 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav-links li{
+    list-style: none;
+    display: inline;
+    margin: 0 15px;
+}
+
+.nav-links li a{
+    text-decoration: none;
+    color: black;
+    font-weight: lighter;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.btn{
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    color: white;
+    background-image: linear-gradient(to right, hsl(136, 65%, 51%), hsl(192, 70%, 51%)) ;
+}
+
+.hero-section{
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 60px;
+    background-color: whitesmoke;
+}
+
+.hero-section .hero-text{
+    margin: 100px;
+}
+
+.hero-section .hero-text h1{
+    width: 40%;
+    color: rgb(59, 58, 58);
+    word-spacing: 5px;
+}
+
+.hero-section .hero-text p{
+    width: 50%;
+    color: gray;
+    margin: 40px 0;
+    line-height: 1.5;
+}
+
+.hero-section img{
+    width: 500px;
+    height: 600px;
+}
+
+.main-card{
+    background-color: rgb(243, 238, 238) ;
+    padding: 60px 160px;
+}
+
+.main-text p{
+    padding: 20px 0px ;
+    width: 45%;
+    line-height: 1.5;
+    color: gray;
+}
+
+.card-section{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    gap: 50px;
+}
+
+.card-section .card h3{
+    margin: 20px 0px;
+}
+
+.card-section .card p{
+    color: gray;
+    line-height: 1.5;
+    width: 90%;
+}
+
+.article-section{
+    padding: 60px 160px;
+}
+
+.article-section img{
+    width: 260px;
+    height: 200px;
+}
+
+.article-card{
+    display: flex;
+    gap: 50px;
+    margin-top: 20px;
+}
+
+.article .article-text{
+    background-color: white;
+    box-shadow: 1px 20px 12px 1px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+}
+
+.footer-section{
+    background-color: hsl(233, 26%, 24%);
+    color: whitesmoke;
+    padding: 50px 60px 25px;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-section .logo-light{
+    margin-bottom: 30px;
+}
+
+.footer-section .social-media.icons{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    /* margin-top: 20px; */
+}
+
+.footer-section li{
+    gap: 12px;
+    padding: 5px;
+    text-decoration: none;
+    padding: 5px;
+    list-style: none;
+}
+
+.footer-section p{
+    color: whitesmoke;
+}
+
+.footer-section .request{
+    padding: 5px;
+    margin-right: 20px;
+    gap: 50px;
+    justify-content: space-between;
+    text-align: right;
+}
+
+.footer-section .btn{
+    margin-bottom: 20px;
+}
+
+
+
+
+/* media query */
+@media screen and (max-width:900px) {
+    .nav-links li{
+        display: none;
+    }
+    
+    .hero-section{
+        flex-direction: column-reverse;
+        padding: 15px 10px;
+    }
+
+    .hero-section img{
+        width: 400px;
+        height: 500px;
+    }
+
+     .hero-text{
+        padding: 0;
+    } 
+
+    .hero-section .hero-text h1{
+        width: 140%;
+    }
+
+    .hero-section .hero-text p{
+        width: 140%;
+    }
+
+    .main-card{
+        padding: 30px 20px;
+    }
+
+    .main-text p{
+        width: 100%;
+    }
+
+    .card-section{
+        flex-direction: column;
+        padding: 30px 50px;
+        align-content: center;
+    }
+
+    .article-section{
+        padding: 30px 20px;
+    }
+
+    /* .article-section .article-card .article img{
+        width: 150%; */
+
+    .article-card{
+        flex-direction: column;
+    }
+
+    .article-card .article-text{
+        width: 75%;
+    }
+
+    .footer-section{
+        flex-direction: column;
+        align-items: flex-start;
+        /* align-content: center; */
+    }
+
+
+}
